@@ -1,0 +1,42 @@
+{
+  "nodeTypes": {
+    "e6471c3efc0046278a1ffb0ecea53762-1": {
+      "_id": "e6471c3efc0046278a1ffb0ecea53762-1",
+      "description": "XDebugJS",
+      "displayName": "XDebugJS",
+      "errorOutcome": false,
+      "inputs": [],
+      "libraries": [],
+      "outcomes": [
+        "true"
+      ],
+      "outputs": [],
+      "properties": {
+        "autoSubmitSeconds": {
+          "defaultValue": 0,
+          "description": "Seconds to wait before auto-submitting.\n0 = wait forever for manual nodeState.submit().",
+          "multivalued": false,
+          "required": false,
+          "title": "Auto Submit (seconds)",
+          "type": "NUMBER"
+        },
+        "enabled": {
+          "defaultValue": true,
+          "description": "When false, passes through immediately. No-op.",
+          "multivalued": false,
+          "required": true,
+          "title": "Enable",
+          "type": "BOOLEAN"
+        }
+      },
+      "script": "file://XDebugJS.nodeTypes.js",
+      "serviceName": "e6471c3efc0046278a1ffb0ecea53762",
+      "tags": [
+        "Debug",
+        "utilities"
+      ],
+      "version": 1
+    }
+  },
+  "meta": null
+}
